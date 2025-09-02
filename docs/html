@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> site</style>
+    </title>
+    <h1>texto</h1>
+    <style>
+   body {
+    background-color:rgb(143, 129, 129);
+   }
+   h1{
+    color: black;
+    text-align: center;
+   }
+    li{
+        color: #000;
+        text-align: center;
+    }
+    <p{
+        background-color: rgb(148, 14, 14);
+    }
+    </style>
+</head>
+<body>
+    }
+    
+    <div>
+     <h1>pagina do site</h1>
+    </div>
+    <div>
+        <nav class="menu">
+            <ul class="central"></ul>
+                <li><a href="#sec1"> secçao 1</a>
+                <li>escolha 1</li>
+                <li><a href="#sec1"> secçao 2</a></li>
+                <li>escolha 2</li>
+                <li><a href="sec1"> secçao 3</a></ul>
+                <Li> escolha  3</Li>
+                <li><a href="sec1"> secçao 4</a></li>
+                <li>escolha 4</li>
+                </ul>
+        </nav>
+    </div>
+    <div>
+     <section id="sec1">
+     <h2>tabelas</h2>
+     <table>
+        <tr>
+            <th>nome</th><th>e-mail</th><th>rgm</th>
+        </tr>
+        <tr>
+            <td>juliana</td>
+            <td>aluno.silva@gmail.com</td>
+            <td>8888456</td>
+            <tda{
+            padding: 0.4rem;
+            }
+        </tr>
+     </table>
+     </section>
+    </div>
+    <footer>
+        <p>site de texte</p>
+    </footer>
+    <img src="dowload.png" alt="html>"
+</body>
+</html>
+<a href="htps:sitedeteste.com"</a>
